@@ -1,0 +1,23 @@
+{
+  "_comment": "Per-exam-model layout profiles (PROOF OF CONCEPT - illustrative values; no real data included). The 3-digit model id is the middle field of the bottom QR code (e.g. ag[456]y2026...). Add a new exam model by adding an entry here - no code changes. item_fx/item_fy/sheet_* describe the continuation-page OMR grid in canonical-frame fractions; set them to null when the grid has not been calibrated yet (continuation pages of that model are then flagged for review instead of mis-read).",
+  "123": {
+    "name": "Model 123",
+    "_note": "OMR grid calibrated from sample blank continuation sheets (not included) and labels read off the printed page header: ITEM row = 8 bubbles, SHEET row = 5 bubbles.",
+    "item_labels": ["2.3", "2.4", "3", "4.2", "5.1", "7.2", "8.1", "8.3"],
+    "item_fx": [0.202, 0.296, 0.373, 0.468, 0.561, 0.655, 0.749, 0.843],
+    "item_fy": 0.168,
+    "sheet_labels": ["2", "3", "4", "5", "6"],
+    "sheet_fx": [0.654, 0.717, 0.780, 0.843, 0.906],
+    "sheet_fy": 0.204
+  },
+  "456": {
+    "name": "Model 456",
+    "_note": "OMR grid calibrated from sample blank continuation sheets (not included): ITEM row = 13 bubbles, SHEET row = 4 bubbles.",
+    "item_labels": ["2.1", "2.2", "2.3", "4.2", "6", "7", "8", "9", "11", "12", "13", "14", "15"],
+    "item_fx": [0.131, 0.203, 0.276, 0.348, 0.404, 0.460, 0.514, 0.570, 0.636, 0.704, 0.770, 0.837, 0.904],
+    "item_fy": 0.168,
+    "sheet_labels": ["2", "3", "4", "5"],
+    "sheet_fx": [0.713, 0.777, 0.839, 0.902],
+    "sheet_fy": 0.204
+  }
+}

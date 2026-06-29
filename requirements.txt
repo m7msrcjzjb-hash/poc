@@ -1,0 +1,12 @@
+# OMR answer-sheet extraction pipeline (proof of concept)
+# Install:  python -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt
+# Native deps (macOS):  brew install tesseract        (zbar NOT needed - pyzbar is intentionally avoided)
+
+PyMuPDF>=1.24            # rasterize PDF pages
+opencv-contrib-python-headless>=4.10   # image processing + WeChat QR DL fallback
+zxing-cpp>=2.2           # primary QR decoder (rotate/invert/downscale built in)
+pytesseract>=0.3.10      # OCR cross-check of the printed ID number
+numpy>=1.26
+
+# NOTE: pyzbar is deliberately omitted. On Apple Silicon + Homebrew libzbar it
+# deadlocks inside zbar_image_scanner. zxing-cpp + WeChat cover decoding better.

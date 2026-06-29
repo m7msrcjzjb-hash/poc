@@ -1,0 +1,33 @@
+# ============================================================================
+# Proof-of-concept repository: SOURCE CODE ONLY.
+# No real scans, screenshots, or extracted identifiers are ever committed.
+# ============================================================================
+
+# --- input data: scanned answer-sheet PDFs (never commit) -------------------
+*.pdf
+
+# --- ground-truth / reference screenshots of real pages ---------------------
+Screenshot*.png
+screenshots/
+
+# --- pipeline outputs (contain decoded real identifiers) --------------------
+results*.json
+results*.csv
+
+# --- debug crops emitted by `extract.py --debug` (derived from real pages) ---
+debug/
+
+# --- one-off probes, stale outputs, sample artifacts, WIP generators ---------
+scratch/
+
+# --- python environment / bytecode ------------------------------------------
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# --- editor / OS noise ------------------------------------------------------
+.DS_Store
+.idea/
+.vscode/
